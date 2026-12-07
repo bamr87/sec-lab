@@ -4,7 +4,7 @@
 - **Status:** ratified
 - **Date:** 2026-11-16
 - **Proposed by:** Grok Bot (agent), at the maintainer's request
-- **Ratified by:** #5
+- **Ratified by:** https://github.com/bamr87/sec-lab/pull/5 (merged by bamr87 on 2026-11-18)
 - **Affects:** constitution §1; PRD §1.1; feature SECL-008
 - **Supersedes:** none
 - **Related:** [PRD.md](../../PRD.md) §1.1; feature SECL-008
