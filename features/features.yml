@@ -86,3 +86,53 @@ features:
     surface: docs
     link: "docs/constitution.md"
     docs: "PRD.md"
+  - id: SECL-009
+    title: "Challenge registry with hashed per-install flags"
+    description: "Registry of challenges (OWASP category, CWE, difficulty, tiered hints, write-up, expected scanner findings) with flags derived per install and never committed, a submit endpoint and local progress. Tracked in https://github.com/bamr87/sec-lab/issues/23."
+    implemented: false
+    status: planned
+    prd: [FR7]
+    surface: api
+    docs: PRD.md
+    tags: [phase-4, deep-dive]
+    date: 2026-12-01
+  - id: SECL-010
+    title: "Vulnerable and fixed variants with exploit tests"
+    description: "Each challenge ships a vulnerable and a fixed variant; one exploit test per challenge succeeds against the vulnerable variant and fails against the fixed one. Tracked in https://github.com/bamr87/sec-lab/issues/24."
+    implemented: false
+    status: planned
+    prd: [FR8]
+    surface: api
+    docs: PRD.md
+    tags: [phase-4, deep-dive]
+    date: 2026-12-01
+  - id: SECL-011
+    title: "Isolated local container"
+    description: "Non-root container with a health check; compose publishes 127.0.0.1 only and puts the DAST scanner on an internal network. Tracked in https://github.com/bamr87/sec-lab/issues/25."
+    implemented: false
+    status: planned
+    prd: [FR9]
+    surface: infra
+    docs: PRD.md
+    tags: [phase-4, deep-dive]
+    date: 2026-12-01
+  - id: SECL-012
+    title: "Fleet hardening pack (Semgrep rules)"
+    description: "A custom Semgrep rule with semgrep --test fixtures and a guidance note per fixed challenge, indexed for the hub security kit. Tracked in https://github.com/bamr87/sec-lab/issues/26."
+    implemented: false
+    status: planned
+    prd: [FR10]
+    surface: infra
+    docs: PRD.md
+    tags: [phase-4, deep-dive]
+    date: 2026-12-01
+  - id: SECL-013
+    title: "Accessible offline challenge UI"
+    description: "Server-rendered, offline, keyboard-operable HTML UI listing challenges with hints, flag submission and progress, behind a permanent local-only warning banner. Tracked in https://github.com/bamr87/sec-lab/issues/27."
+    implemented: false
+    status: planned
+    prd: [FR11]
+    surface: ui
+    docs: PRD.md
+    tags: [phase-4, deep-dive]
+    date: 2026-12-01

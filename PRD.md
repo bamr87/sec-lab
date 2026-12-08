@@ -12,6 +12,7 @@ Break things on purpose: an intentionally vulnerable web app, the scanners that 
 | --- | --- | --- |
 | 0.1 | 2026-10-28 | Initial requirements and phased roadmap (repo foundation). |
 | 0.2 | 2026-11-16 | Added §1.1 missions (amendment record in docs/amendments/). |
+| 0.3 | 2026-12-01 | Planned FR7–FR11 (phase 4) from the daily repo deep dive. |
 
 ## 1.1 Missions
 
@@ -62,7 +63,15 @@ Phases are the build order: an agent picks the earliest unserved requirement fir
 - FR5: DAST baseline scan with OWASP ZAP in CI against a container
 - FR6: Fix write-ups linked per challenge
 
-### 4.4 Non-functional
+### 4.4 Phase 4 — Lab depth (planned, deep-dive 2026-12-01)
+
+- FR7: Challenge registry with per-install hashed flags and local progress (tracked in [#23](https://github.com/bamr87/sec-lab/issues/23))
+- FR8: Vulnerable and fixed variant per challenge, proven by exploit regression tests (tracked in [#24](https://github.com/bamr87/sec-lab/issues/24))
+- FR9: Isolated local container: non-root, published on 127.0.0.1 only, internal network for the DAST scanner (tracked in [#25](https://github.com/bamr87/sec-lab/issues/25))
+- FR10: Fleet hardening pack: a tested Semgrep rule and a guidance note per fixed challenge (tracked in [#26](https://github.com/bamr87/sec-lab/issues/26))
+- FR11: Accessible offline web UI for challenges, hints, flag submission and progress (tracked in [#27](https://github.com/bamr87/sec-lab/issues/27))
+
+### 4.5 Non-functional
 
 - NFR1: CI (`.github/workflows/ci.yml`, the fleet standard gate) passes on every PR.
 - NFR2: No secrets or credentials are committed; configuration comes from environment variables.
@@ -83,6 +92,11 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [SECL-006](features/features.yml) | Fix write-ups linked per challenge | planned | [`PRD.md`](PRD.md) | FR6 |
 | [SECL-007](features/features.yml) | Standard CI gate | shipped | [`.github/workflows/ci.yml`](.github/workflows/ci.yml) | NFR1 |
 | [SECL-008](features/features.yml) | Constitution missions | planned | [`docs/constitution.md`](docs/constitution.md) · [`PRD.md`](PRD.md) | MR1 |
+| [SECL-009](features/features.yml) | Challenge registry with hashed per-install flags | planned | [`PRD.md`](PRD.md) | FR7 |
+| [SECL-010](features/features.yml) | Vulnerable and fixed variants with exploit tests | planned | [`PRD.md`](PRD.md) | FR8 |
+| [SECL-011](features/features.yml) | Isolated local container | planned | [`PRD.md`](PRD.md) | FR9 |
+| [SECL-012](features/features.yml) | Fleet hardening pack (Semgrep rules) | planned | [`PRD.md`](PRD.md) | FR10 |
+| [SECL-013](features/features.yml) | Accessible offline challenge UI | planned | [`PRD.md`](PRD.md) | FR11 |
 
 **Requirement → feature trace**
 
@@ -96,4 +110,9 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR6 | SECL-006 |
 | NFR1 | SECL-007 |
 | MR1 | SECL-008 |
+| FR7 | SECL-009 |
+| FR8 | SECL-010 |
+| FR9 | SECL-011 |
+| FR10 | SECL-012 |
+| FR11 | SECL-013 |
 <!-- features:end -->
