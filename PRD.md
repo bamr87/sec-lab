@@ -91,7 +91,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [SECL-005](features/features.yml) | DAST baseline scan with OWASP ZAP in CI against a container | planned | [`PRD.md`](PRD.md) | FR5 |
 | [SECL-006](features/features.yml) | Fix write-ups linked per challenge | planned | [`PRD.md`](PRD.md) | FR6 |
 | [SECL-007](features/features.yml) | Standard CI gate | shipped | [`.github/workflows/ci.yml`](.github/workflows/ci.yml) | NFR1 |
-| [SECL-008](features/features.yml) | Constitution missions | planned | [`docs/constitution.md`](docs/constitution.md) · [`PRD.md`](PRD.md) | MR1 |
+| [SECL-008](features/features.yml) | Constitution missions | shipped | [`docs/constitution.md`](docs/constitution.md) · [`PRD.md`](PRD.md) | MR1 |
 | [SECL-009](features/features.yml) | Challenge registry with hashed per-install flags | planned | [`PRD.md`](PRD.md) | FR7 |
 | [SECL-010](features/features.yml) | Vulnerable and fixed variants with exploit tests | planned | [`PRD.md`](PRD.md) | FR8 |
 | [SECL-011](features/features.yml) | Isolated local container | planned | [`PRD.md`](PRD.md) | FR9 |
